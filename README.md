@@ -1,4 +1,4 @@
-# bno055_test
+# bno055_sense_gyro_Visualized
 
 GY-BNO055 + 서보 2축 테스트 (XIAO ESP32 S3)
 
